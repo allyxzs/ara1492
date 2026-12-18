@@ -1,0 +1,58 @@
+{
+    "fixtures": [
+        {
+            "color_temp_k": 4000,
+            "dimming_percent": 0,
+            "hours_per_night": 12,
+            "lumens": 12000,
+            "name": "Central Avenue streetlamp",
+            "shielding": "unshielded",
+            "upward_percent": 35
+        },
+        {
+            "color_temp_k": 3500,
+            "dimming_percent": 10,
+            "hours_per_night": 11,
+            "lumens": 6000,
+            "name": "Riverside promenade lamp",
+            "shielding": "partial",
+            "upward_percent": 18
+        },
+        {
+            "color_temp_k": 5000,
+            "dimming_percent": 0,
+            "hours_per_night": 14,
+            "lumens": 4500,
+            "name": "Corner shop sign",
+            "shielding": "unshielded",
+            "upward_percent": 42
+        },
+        {
+            "color_temp_k": 2700,
+            "dimming_percent": 40,
+            "hours_per_night": 9,
+            "lumens": 1200,
+            "name": "Park path bollard",
+            "shielding": "full_cutoff",
+            "upward_percent": 2
+        },
+        {
+            "color_temp_k": 3000,
+            "dimming_percent": 20,
+            "hours_per_night": 10,
+            "lumens": 8000,
+            "name": "Library facade floodlight",
+            "shielding": "shielded",
+            "upward_percent": 8
+        },
+        {
+            "color_temp_k": 2700,
+            "dimming_percent": 0,
+            "hours_per_night": 8,
+            "lumens": 800,
+            "name": "Porch light, Elm Street",
+            "shielding": "partial",
+            "upward_percent": 15
+        }
+    ]
+}
